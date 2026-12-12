@@ -1,1 +1,136 @@
 Add Museum of Biradar website.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Museum of Biradar ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Georgia,serif;
+ background:#fff7f0;color:#513b3b;text-align:center
+}
+header{
+ min-height:90vh;padding:100px 20px 60px;
+ display:flex;flex-direction:column;justify-content:center;
+ background:linear-gradient(145deg,#f8d9d0,#fff0df,#fce8e8)
+}
+h1{font-size:clamp(2.5rem,8vw,5rem);margin:15px 0}
+h2{color:#a65c68}
+p{line-height:1.7}
+button{
+ border:0;border-radius:30px;padding:14px 25px;
+ background:#a65c68;color:white;font-size:16px;
+ cursor:pointer;margin:10px
+}
+section{padding:55px 18px}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;max-width:950px;margin:30px auto
+}
+.card{
+ background:white;padding:25px 18px;border-radius:20px;
+ box-shadow:0 5px 18px #70404018;cursor:pointer;
+ transition:.2s
+}
+.card:hover{transform:translateY(-5px)}
+.emoji{font-size:42px}
+#popup{
+ display:none;position:fixed;inset:0;background:#0008;
+ align-items:center;justify-content:center;padding:20px
+}
+.modal{
+ background:#fff7f0;padding:35px 25px;border-radius:20px;
+ max-width:420px;width:100%
+}
+footer{padding:50px 20px;background:#f5d9d6}
+.small{font-size:14px;color:#856c6c}
+</style>
+</head>
+<body>
+
+<header>
+ <p>✨ A VERY SPECIAL PLACE ✨</p>
+ <h1>THE MUSEUM<br>OF BIRADAR</h1>
+ <p>A collection of rare memories, priceless qualities<br>
+ and one extremely irritating human being.</p>
+ <button onclick="document.getElementById('museum').scrollIntoView({behavior:'smooth'})">
+ ENTER THE MUSEUM ❤️
+ </button>
+ <p class="small">Established with love, complaints and unlimited nakhre.</p>
+</header>
+
+<section id="museum">
+ <h2>Welcome, Dear Biradar!</h2>
+ <p>Today, you are not just a visitor.<br>
+ You are the most special exhibit in this entire museum.</p>
+
+ <div class="grid">
+  <div class="card" onclick="show('Patience Machine','A rare machine that handles unlimited Janhvi nakhre without shutting down. Its patience level is still being researched! 😂')">
+   <div class="emoji">⚙️</div>
+   <h3>The Patience Machine</h3>
+   <p>Rare ability to handle my nakhre.</p>
+  </div>
+
+  <div class="card" onclick="show('The Innocent Face','Looks completely innocent after irritating Janhvi for hours. Scientists have failed to explain this talent. 🤭')">
+   <div class="emoji">😇</div>
+   <h3>The Innocent Face</h3>
+   <p>Too innocent to be trusted!</p>
+  </div>
+
+  <div class="card" onclick="show('The Nakhre Collection','A priceless collection of teasing, arguments, complaints and those little moments that make our conversations special.')">
+   <div class="emoji">🎭</div>
+   <h3>The Nakhre Collection</h3>
+   <p>Unlimited drama, no exchange.</p>
+  </div>
+
+  <div class="card" onclick="show('Rare Species','One of one. Not available in any market. Can be irritating, caring, funny and unpredictable all at once.')">
+   <div class="emoji">🦋</div>
+   <h3>A Rare Species</h3>
+   <p>One of one. No duplicate found.</p>
+  </div>
+
+  <div class="card" onclick="show('Smile Generator','A special feature that can turn an ordinary day into a memorable one. Sometimes without even trying. ❤️')">
+   <div class="emoji">😊</div>
+   <h3>The Smile Generator</h3>
+   <p>Produces unexpected happy moments.</p>
+  </div>
+
+  <div class="card" onclick="show('VIP Hall','The most important section of this museum. Reserved for someone whose place in my little world is truly special.')">
+   <div class="emoji">👑</div>
+   <h3>The VIP Hall</h3>
+   <p>Reserved for Biradar only.</p>
+  </div>
+ </div>
+</section>
+
+<div id="popup" onclick="closePopup()">
+ <div class="modal" onclick="event.stopPropagation()">
+  <h2 id="popTitle"></h2>
+  <p id="popText"></p>
+  <button onclick="closePopup()">Close ❤️</button>
+ </div>
+</div>
+
+<footer>
+ <h2>One of One. Always. ❤️</h2>
+ <p>Thank you for being the most special exhibit<br>
+ in this little museum.</p>
+ <h3>I HATE U BIRADAR AND WILL ALWAYS DO! ❤️</h3>
+ <p class="small">Museum of Biradar • Birthday Special 2026</p>
+</footer>
+
+<script>
+function show(title,text){
+ document.getElementById('popTitle').innerText=title;
+ document.getElementById('popText').innerText=text;
+ document.getElementById('popup').style.display='flex';
+}
+function closePopup(){
+ document.getElementById('popup').style.display='none';
+}
+</script>
+</body>
+</html>
